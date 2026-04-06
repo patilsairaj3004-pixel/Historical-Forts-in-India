@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Maharashtra Forts & Swarajya | Diploma Project</title>
+
+<style>
+/* GLOBAL STYLES */
+body{
+    margin:0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color:white;
+    overflow-x:hidden;
+    background: linear-gradient(-45deg,#0d1b2a,#1b263b,#0d1b2a,#1b263b);
+    background-size: 400% 400%;
+    animation: gradientBG 20s ease infinite;
+}
+
+
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+
+nav{
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(8px);
+    padding: 15px 0;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+nav h2{
+    font-size:24px;
+    color:#fdda0d;
+    margin-bottom:8px;
+}
+nav ul{
+    list-style:none;
+    display:inline-flex;
+    gap:20px;
+    padding:0;
+    margin:0;
+}
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    padding:10px 22px;
+    border-radius:25px;
+    border:2px solid #fdda0d;
+    transition:0.3s;
+}
+nav ul li a:hover{
+    background:#fdda0d;
+    color:black;
+    transform: scale(1.1);
+}
+
+
+.hero{
+    height:90vh;
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/b/b4/Sahyadri_Hill_Forts.jpg");
+    background-size:cover;
+    background-position:center;
+    position:relative;
+    text-align:center;
+}
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background: rgba(0,0,0,0.55);
+}
+.hero-content{
+    position:relative;
+    top:30%;
+}
+.hero h1{
+    font-size:48px;
+    color:#fdda0d;
+    text-shadow:2px 2px 12px black;
+}
+.hero p{
+    font-size:20px;
+    width:75%;
+    margin:auto;
+    padding-top:15px;
+}
+
+
+.section{
+    padding:70px 10%;
+}
+.section h2{
+    text-align:center;
+    color:#fdda0d;
+    margin-bottom:25px;
+}
+.info-box{
+    background: rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:20px;
+    backdrop-filter: blur(10px);
+    font-size:18px;
+    line-height:2;
+}
+
+/* POINTS STYLING */
+.info-box ul{
+    list-style: disc;
+    padding-left:25px;
+}
+.info-box ul li{
+    margin-bottom:12px;
+}
+
+.main-title{
+  text-align:center;
+  font-size:50px;
+  font-weight:800;
+  background:linear-gradient(90deg,#fdda0d,#ff6f00,#fdda0d);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  text-shadow:2px 2px 10px rgba(0,0,0,0.6);
+  animation:grad 5s linear infinite;
+  margin:40px 0;
+}
+
+footer{
+    text-align:center;
+    padding:18px;
+    background:black;
+    font-size:14px;
+    margin-top:40px;
+}
+
+@keyframes grad{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <h2 class="main-title">Maharshtrian culture</h2>
+	<br>
+    <ul>
+        <li><a href="home_page.html"> HOME PAGE</a></li>
+        <li><a href="10_1about.html">WESTERN MAHARASHTRA FORT</a></li>
+        <li><a href="10_2about.html">SOUTHERN MAHARASHTRA FORT</a></li>
+        <li><a href="10_3about.html">NORTHERN MAHARASHTRA FORT</a></li>
+        <li><a href="10_4about.html">EASTERN MAHARASHTRA FORT</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<div id="home" class="hero">
+    <div class="hero-content">
+        <h1>Forts of Maharashtra & Hindavi Swarajya</h1>
+        <p>
+            Maharashtra — The land of courageous fort defenders, visionaries, and strategic hill forts under Chhatrapati Shivaji Maharaj.  
+            Learn the history, architecture, and legacy of Swarajya forts.
+        </p>
+    </div>
+</div>
+
+<!-- WESTERN -->
+<div id="western" class="section">
+    <h2>🛡️ Western Maharashtra Forts</h2>
+    <div class="info-box">
+        <ul>
+            <li>High concentration of forts in Sahyadri & Konkan regions.</li>
+            <li>Key forts: Raigad, Pratapgad, Sinhagad, Torna, Lohagad.</li>
+            <li>Defended trade routes & coastal areas.</li>
+            <li>Raigad was the capital fort of Shivaji Maharaj.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- SOUTHERN -->
+<div id="southern" class="section">
+    <h2>🎖️ Southern Maharashtra Forts</h2>
+    <div class="info-box">
+        <ul>
+            <li>Located around Satara & Kolhapur.</li>
+            <li>Used for administration, army barracks, and defense.</li>
+            <li>Supported Maratha Kingdom expansion.</li>
+            <li>Historical battles & royal stories preserved.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- NORTHERN -->
+<div id="northern" class="section">
+    <h2>⚔️ Northern Maharashtra Forts</h2>
+    <div class="info-box">
+        <ul>
+            <li>Located near Nashik, Ajanta & central India trade routes.</li>
+            <li>Strategically important for defense & observation.</li>
+            <li>Protected villages & regional borders.</li>
+            <li>Historic battle sites and treasure storage.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- EASTERN -->
+<div id="eastern" class="section">
+    <h2>🛡️ Eastern Maharashtra Forts</h2>
+    <div class="info-box">
+        <ul>
+            <li>Connected Deccan plateau valleys & major trade routes.</li>
+            <li>Used by Shahaji & Shivaji Maharaj for army movements.</li>
+            <li>Important for expansion into interior India.</li>
+            <li>Forts contain temples, hidden paths, & water reservoirs.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- IMPORTANCE -->
+<div class="section">
+    <h2>📜 Importance of Maharashtra Forts</h2>
+    <div class="info-box">
+        <ul>
+            <li>Forts were defense centers, trade control posts, and strategic bases.</li>
+            <li>Every fort had water reservoirs, temples, and secret escape routes.</li>
+            <li>Hilltops provided visibility, observation & communication advantage.</li>
+            <li>Forts were connected via watchman fire/flag signaling system.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- SWARAJYA HISTORY -->
+<div class="section">
+    <h2>🏰 Swarajya & Shivaji Maharaj History</h2>
+    <div class="info-box">
+        <ul>
+            <li>Chhatrapati Shivaji Maharaj established Hindavi Swarajya in 17th century.</li>
+            <li>Used forts as backbone of defense & administration.</li>
+            <li>Expanded territory across Maharashtra, Konkan, Deccan & Mysore regions.</li>
+            <li>Forts housed soldiers, queens, commanders, & strategic posts.</li>
+            <li>Legends of valor, battles, and architectural genius preserved till today.</li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    © 2026 • Maharashtra Forts • Hindavi Swarajya • Diploma Project
+</footer>
+
+</body>
+</html>
